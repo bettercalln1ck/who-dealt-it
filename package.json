@@ -1,0 +1,1 @@
+{"name":"who-dealt-it","type":"module","engines":{"node":">=22"},"scripts":{"start":"node server.js","public":"trap 'kill 0' EXIT; node server.js & cloudflared tunnel --no-autoupdate --url http://localhost:${PORT:-3000}","test":"node --test"}}
